@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.1.0",
+  "profile_id": "securityforge-local-python-v1",
+  "evaluated_on": "2026-12-06",
+  "destination": "/path/to/securityforge",
+  "discovery": {
+    "schema_version": "1.0.0",
+    "project": {
+      "id": "securityforge",
+      "name": "SecurityForge",
+      "objective": "Evaluar cambios de repositorios autorizados y comunicar un dictamen reproducible de seguridad para pull requests.",
+      "problem": "Los escáneres producen reportes dispersos y el mantenedor debe decidir qué hallazgos introdujo un cambio y cuáles requieren acción.",
+      "target_users": [
+        "Mantenedores de repositorios",
+        "Responsables de CI/CD"
+      ],
+      "type": "automation",
+      "maturity": "prototype",
+      "risk_classification": "moderate",
+      "visibility": "public"
+    },
+    "requirements": {
+      "functional": [
+        "SF-R01 Importar y normalizar reportes defensivos",
+        "SF-R02 Comparar base y candidato",
+        "SF-R03 Evaluar política versionada",
+        "SF-R04 Emitir dictamen y evidencia redactada"
+      ],
+      "non_functional": [
+        "Evaluación reproducible",
+        "Entradas y tiempos acotados",
+        "Ausencia de secretos en salidas y errores"
+      ]
+    },
+    "scope": {
+      "mvp": [
+        "CLI local con reportes sintéticos de secretos y dependencias",
+        "Un ecosistema de dependencias en el piloto",
+        "Contrato de salida estable para futura integración CI/CD"
+      ],
+      "exclusions": [
+        "Auditoría de infraestructura",
+        "Corrección automática",
+        "Interfaz web",
+        "Bloqueos de CI en el primer piloto"
+      ]
+    },
+    "constraints": [
+      "Solo repositorios autorizados",
+      "USD 0 adicionales como supuesto de trabajo",
+      "La evaluación no ejecuta código del repositorio inspeccionado"
+    ],
+    "budget": {
+      "additional_usd": 0
+    },
+    "assumptions": [
+      "Piloto informativo antes de bloqueo",
+      "Repositorio público aprobado por el propietario",
+      "Python 3.12+ como candidato"
+    ],
+    "open_questions": [
+      {
+        "field": "pilot.implementation_target",
+        "question": "¿Qué repositorio y ecosistema se usarán para el piloto?",
+        "blocking": false
+      },
+      {
+        "field": "pilot.policy_threshold",
+        "question": "¿Qué umbral y tolerancia de latencia aprobará el propietario del producto?",
+        "blocking": false
+      }
+    ],
+    "decision_register": [],
+    "success_criteria": [
+      "Hay un dictamen reproducible sobre un par base/candidato.",
+      "Un origen requerido ausente produce revisión incompleta salvo que exista un bloqueo confirmado.",
+      "El reporte identifica la acción de remediación y omite valores de secretos."
+    ],
+    "explicit_contradictions": []
+  },
+  "selections": {
+    "stack": {
+      "state": "proposed",
+      "candidate_id": "stack-python-local-automation"
+    },
+    "starter": {
+      "state": "build_own",
+      "candidate_id": "python-local-automation-own"
+    },
+    "ui": {
+      "state": "not_applicable",
+      "candidate_id": null
+    },
+    "features": [],
+    "deployment": {
+      "state": "proposed",
+      "candidate_id": "deployment-local"
+    }
+  },
+  "budget": {
+    "additional_usd": 0,
+    "state": "known"
+  },
+  "simulation": false,
+  "generation_profile_id": "python-local-automation",
+  "agents": [
+    "codex",
+    "chatgpt"
+  ],
+  "selected_skills": [],
+  "initial_git_baseline": false,
+  "git_author": null,
+  "destination_policy": "ABSENT_NEW"
+}
