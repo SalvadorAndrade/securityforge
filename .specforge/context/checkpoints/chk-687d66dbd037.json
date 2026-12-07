@@ -1,0 +1,93 @@
+{
+  "acceptance_refs": [
+    "AC-001",
+    "AC-002",
+    "AC-003",
+    "AC-004"
+  ],
+  "authorized_scope": [
+    "Revisar el diseño y la evidencia de Discovery"
+  ],
+  "blockers": [],
+  "changes": [],
+  "checkpoint_id": "chk-687d66dbd037",
+  "constraints": [
+    "Piloto con datos sintéticos",
+    "Bootstrap Apply sujeto a aprobación del plan y destino"
+  ],
+  "created_at": "2026-12-07T18:33:00Z",
+  "decision_refs": [
+    "DC-001",
+    "DC-002",
+    "DC-003"
+  ],
+  "evidence": [
+    {
+      "kind": "command",
+      "path": "docs/evidence/README.md",
+      "result": "passed",
+      "summary": "Discovery COMPLETE, manifiesto VALID y G0–G2 READY para Discovery desde la clonación pública."
+    }
+  ],
+  "git": {
+    "branch": "main",
+    "context_commit": "fd6dc7f38075db0a563db3b6390076633d116eba",
+    "detached": false,
+    "unpersisted_paths": [],
+    "working_tree": "clean"
+  },
+  "next_action": "Revisar el diseño y acordar el ecosistema y repositorio del piloto.",
+  "non_persisted_information": [],
+  "objective": "Conservar el diseño público de SecurityForge para revisión.",
+  "pending": [
+    {
+      "owner": "product-owner",
+      "phase": "review",
+      "summary": "Revisar criterios y decidir ecosistema y repositorio piloto."
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "state": "local"
+  },
+  "project": {
+    "id": "securityforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/securityforge.git"
+  },
+  "references": [
+    {
+      "path": "docs/sprint-000.md",
+      "purpose": "Alcance, decisiones y criterios de aceptación",
+      "sha256": "68c73d7206fd3baac69cb986048dd7962ef87387a8013c0c5e598dd22cac2b23"
+    },
+    {
+      "path": "docs/evidence/README.md",
+      "purpose": "Validación reproducible del Discovery",
+      "sha256": "a66419352c3d386ff5cc55ec0677a27958802d312f2e4926b6ea338f2000f1a9"
+    },
+    {
+      "path": ".specforge/discovery.json",
+      "purpose": "Discovery público",
+      "sha256": "52a69538d26da09b0a441dd9218f1837850bfb7fda56c5646427da741e71f696"
+    },
+    {
+      "path": ".specforge/manifest.json",
+      "purpose": "Manifiesto público",
+      "sha256": "bd38634c8f254aa3b270bcb801f4987e50ecdffb108237aac134845aa7ab1d86"
+    },
+    {
+      "path": ".specforge/bootstrap-profile.json",
+      "purpose": "Perfil de bootstrap reproducible",
+      "sha256": "ed99bd809c27dc79a0171f857d3e6985f1dd365aa8a696a7de51b0b9f25ac23f"
+    }
+  ],
+  "schema_version": "1.0",
+  "session": {
+    "actor_role": "architect",
+    "session_id": "securityforge-s000-public"
+  },
+  "sprint": {
+    "id": "S000",
+    "task_id": "S000-04"
+  }
+}

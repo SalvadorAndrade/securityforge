@@ -1,0 +1,52 @@
+{
+  "allowed_operations": [],
+  "authorized_scope": [
+    "Revisar el diseño y la evidencia de Discovery"
+  ],
+  "blockers": [],
+  "completed": [
+    "Definición pública publicada y validaciones de Discovery ejecutadas."
+  ],
+  "constraints": [
+    "Piloto con datos sintéticos"
+  ],
+  "created_at": "2026-12-07T18:33:00Z",
+  "evidence": [
+    {
+      "reference": "docs/evidence/README.md",
+      "summary": "Validación local reproducible de los archivos públicos"
+    }
+  ],
+  "expires_at": null,
+  "git": {
+    "branch": "main",
+    "context_commit": "fd6dc7f38075db0a563db3b6390076633d116eba"
+  },
+  "handoff_id": "hof-f649fde54a84",
+  "integrity": {
+    "algorithm": "sha256",
+    "digest": "4c5a0e36b8d624214f7454184a5caa9822329bd0c4d33d598557e4227a698639"
+  },
+  "next_action": "Revisar el diseño y acordar el ecosistema y repositorio del piloto.",
+  "pending": [
+    "Revisión de criterios, elección de piloto y plan del Sprint 001."
+  ],
+  "project": {
+    "id": "securityforge",
+    "repository_identity": "https://github.com/SalvadorAndrade/securityforge.git"
+  },
+  "recipient": {
+    "logical_id": "securityforge-independent-review",
+    "role": "reviewer"
+  },
+  "schema_version": "1.1",
+  "sender": {
+    "logical_id": "securityforge-public-discovery",
+    "role": "architect"
+  },
+  "source_checkpoint": {
+    "checkpoint_id": "chk-687d66dbd037",
+    "sha256": "71e7f97c8ffd433d55de2a51f4a8133117e817da20603e1fc5a049d71158cc49"
+  },
+  "task": "Revisar el Sprint 000 de SecurityForge."
+}
